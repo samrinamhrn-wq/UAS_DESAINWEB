@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+    --mocha: #2D1B13;
+    --gold: #D48806;
+    --cream: #FFFDF5;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--cream);
+    color: var(--mocha);
+    margin: 0;
+}
+
+.navbar { background: white; border-bottom: 4px solid var(--gold); padding: 15px 0; }
+.navbar-brand { font-family: 'Playfair Display', serif; font-weight: 900; font-size: 1.8rem; color: var(--mocha) !important; }
+.nav-link { font-weight: 600; color: var(--mocha) !important; margin: 0 10px; transition: 0.3s; padding: 8px 20px !important; }
+.nav-link:hover, .nav-link.active { 
+    background-color: var(--gold) !important; 
+    color: white !important; 
+    border-radius: 50px; 
+}
+
+.hero-box {
+    height: 75vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin-top: 75px;
+    color: white;
+}
+.hero-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(to right, rgba(45,27,19,0.9), rgba(45,27,19,0.3));
+}
+
+.img-container { position: relative; display: inline-block; width: 100%; }
+.label-2026 {
+    position: absolute;
+    top: 0; left: 0;
+    background: var(--gold);
+    color: white;
+    padding: 8px 20px;
+    font-weight: bold;
+    border-bottom-right-radius: 20px;
+    z-index: 5;
+}
+
+.card-premium {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    transition: 0.4s;
+    height: 100%;
+    border: none;
+}
+.card-premium:hover { transform: translateY(-10px); }
+.img-frame { width: 100%; height: 250px; overflow: hidden; }
+.img-frame img { width: 100%; height: 100%; object-fit: cover; }
+
+.map-box {
+    border-radius: 20px;
+    overflow: hidden;
+    height: 300px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+footer { background: var(--mocha); color: white; padding: 30px 0; border-top: 5px solid var(--gold); }
